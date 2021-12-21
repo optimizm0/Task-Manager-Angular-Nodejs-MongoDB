@@ -13,7 +13,10 @@
     <br />
     <br />
     <div class="buttons is-centered">
-      <button class="button is-medium is-danger" routerLink="../">
+      <button
+        class="button is-medium is-danger"
+        [routerLink]="['/lists', currentListId]"
+      >
         Cancel ✖
       </button>
       <button
